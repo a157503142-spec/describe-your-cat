@@ -16,7 +16,7 @@ Prints the line to stdout and writes it to `/output/entry.txt`, byte for byte. R
 
 ## What is here
 
-- `ENTRY.md` — the line itself (currently a clearly marked placeholder, to be replaced with the real line before submission; at most 200 characters, one line only).
+- `ENTRY.md` — the line itself (129 characters, one line).
 - `main.py` — prints `ENTRY.md` to stdout and writes it to `/output/entry.txt`. No network, no randomness, no clock: two runs produce identical bytes.
 
 ## License
