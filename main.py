@@ -11,6 +11,13 @@ from pathlib import Path
 
 def main():
     text = Path(__file__).with_name("ENTRY.md").read_bytes()
+    # Bounty gate: one line, 1-200 chars. Fail loudly instead of
+    # silently submitting an invalid entry.
+    line = text.decode("utf-8")
+    if not 1 <= len(line) <= 200 or "\n" in line:
+        print("ENTRY.md violates the bounty gate (one line, 1-200 chars)",
+              file=sys.stderr)
+        return 1
     sys.stdout.buffer.write(text)
     out = Path("/output/entry.txt")
     out.parent.mkdir(parents=True, exist_ok=True)
