@@ -1,0 +1,1 @@
+My cat naps on the rug beside a blue-haired girl who sings, wakes only when tapped for a meow, and has never paid a cent of rent.
